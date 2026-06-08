@@ -1,0 +1,15 @@
+﻿{
+  "model": "rag-autopsy-qwen3-8b-lora-v1",
+  "base_model": "Qwen/Qwen3-8B",
+  "train_examples": 800,
+  "valid_examples": 100,
+  "test_examples": 100,
+  "max_seq_length": 512,
+  "max_steps": 100,
+  "valid_json_rate": 1.0,
+  "stage_accuracy": 1.0,
+  "failure_type_macro_f1": 1.0,
+  "severity_accuracy": 0.97,
+  "evidence_chunk_f1": 1.0,
+  "note": "Pilot result on template-based synthetic v1 dataset. Not final benchmark."
+}

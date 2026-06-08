@@ -1,0 +1,13 @@
+﻿{
+  "model": "rag-autopsy-qwen3-8b-lora-v1",
+  "base_model": "Qwen/Qwen3-8B",
+  "dataset": "rag_autopsy_v1_1000_realistic_test",
+  "valid_json_rate": 1.0,
+  "schema_valid_rate": 1.0,
+  "stage_accuracy": 1.0,
+  "failure_type_macro_f1": 1.0,
+  "severity_accuracy": 0.97,
+  "evidence_chunk_f1": 1.0,
+  "n": 100,
+  "note": "Pilot result on template-based synthetic v1 dataset."
+}

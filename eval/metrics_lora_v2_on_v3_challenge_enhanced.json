@@ -1,0 +1,318 @@
+{
+  "valid_json_rate": 1.0,
+  "schema_valid_rate": 1.0,
+  "taxonomy_valid_rate": 0.9,
+  "invalid_label_count": 10,
+  "invalid_labels_by_field": {
+    "failure_type": 10
+  },
+  "invalid_label_examples": [
+    {
+      "id": "rag_auto_v3_0008",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "freshness_not_checked"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0019",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "temporal_mismatch"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0028",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "freshness_not_checked"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0039",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "temporal_mismatch"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0048",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "freshness_not_checked"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0059",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "temporal_mismatch"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0068",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "freshness_not_checked"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0079",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "temporal_mismatch"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0088",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "freshness_not_checked"
+        }
+      ]
+    },
+    {
+      "id": "rag_auto_v3_0099",
+      "invalid_labels": [
+        {
+          "field": "failure_type",
+          "value": "temporal_mismatch"
+        }
+      ]
+    }
+  ],
+  "stage_accuracy": 0.75,
+  "failure_type_macro_f1": 0.54,
+  "per_failure_type_f1": {
+    "ambiguous_query_not_resolved": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "citation_overclaim": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "conflicting_sources_unresolved": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "contradiction": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "distractor_ranked_high": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "entity_mismatch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "freshness_check_missing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "freshness_not_checked": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "important_chunk_ranked_low": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "minority_source_overweighted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "missing_evidence": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "no_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+    },
+    "numeric_error": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "overgeneralization": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "partial_answer": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "support": 15
+    },
+    "stale_context": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "temporal_mismatch": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "unsupported_claim": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "wrong_chunk": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "wrong_comparison": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 10
+    }
+  },
+  "severity_accuracy": 0.9,
+  "evidence_precision": 0.9,
+  "evidence_recall": 0.9458333333333333,
+  "evidence_chunk_f1": 0.9111904761904762,
+  "evidence_minimality": 0.9,
+  "evidence_exact_match_rate": 0.65,
+  "root_cause_text_similarity": 0.5995865402925408,
+  "repair_action_text_similarity": 0.5717399077305202,
+  "pipeline_stage_confusion_matrix": {
+    "citation": {
+      "citation": 5
+    },
+    "conflict_resolution": {
+      "conflict_resolution": 10
+    },
+    "freshness": {
+      "freshness": 5,
+      "synthesis": 5
+    },
+    "no_failure": {
+      "synthesis": 5
+    },
+    "query_understanding": {
+      "query_understanding": 5
+    },
+    "reranking": {
+      "retrieval": 5,
+      "synthesis": 5
+    },
+    "retrieval": {
+      "retrieval": 10
+    },
+    "synthesis": {
+      "retrieval": 5,
+      "synthesis": 40
+    }
+  },
+  "failure_type_confusion_matrix": {
+    "ambiguous_query_not_resolved": {
+      "ambiguous_query_not_resolved": 5
+    },
+    "citation_overclaim": {
+      "citation_overclaim": 5
+    },
+    "conflicting_sources_unresolved": {
+      "conflicting_sources_unresolved": 5
+    },
+    "contradiction": {
+      "wrong_chunk": 5
+    },
+    "distractor_ranked_high": {
+      "contradiction": 5
+    },
+    "entity_mismatch": {
+      "entity_mismatch": 5
+    },
+    "freshness_check_missing": {
+      "freshness_not_checked": 5
+    },
+    "important_chunk_ranked_low": {
+      "temporal_mismatch": 5
+    },
+    "minority_source_overweighted": {
+      "minority_source_overweighted": 5
+    },
+    "missing_evidence": {
+      "missing_evidence": 5
+    },
+    "no_failure": {
+      "contradiction": 5
+    },
+    "numeric_error": {
+      "numeric_error": 5
+    },
+    "overgeneralization": {
+      "overgeneralization": 5
+    },
+    "partial_answer": {
+      "contradiction": 5,
+      "partial_answer": 10
+    },
+    "stale_context": {
+      "stale_context": 5
+    },
+    "unsupported_claim": {
+      "unsupported_claim": 5
+    },
+    "wrong_comparison": {
+      "contradiction": 5,
+      "wrong_chunk": 5
+    }
+  },
+  "n": 100
+}

@@ -1,0 +1,43 @@
+# QLoRA training config draft for RAG-Autopsy-8B
+
+base_model: Qwen/Qwen3-8B
+method: qlora
+load_in_4bit: true
+
+dataset:
+  train_file: data/processed/train.sft.jsonl
+  validation_file: data/processed/valid.sft.jsonl
+  text_format: chat_messages
+
+training:
+  max_seq_length: 1024
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.0001
+  num_train_epochs: 2
+  warmup_ratio: 0.03
+  lr_scheduler_type: cosine
+  logging_steps: 10
+  save_steps: 100
+  eval_steps: 100
+  bf16: true
+  fp16: false
+  gradient_checkpointing: true
+  optim: paged_adamw_8bit
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+output:
+  output_dir: outputs/rag-autopsy-qwen3-8b-lora
+  hub_model_id: omtilekar/rag-autopsy-qwen3-8b-lora

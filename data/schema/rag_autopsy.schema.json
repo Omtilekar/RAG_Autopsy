@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RAG Autopsy Dataset Row",
+  "type": "object",
+  "required": [
+    "id",
+    "domain",
+    "query",
+    "retrieved_contexts",
+    "generated_answer",
+    "autopsy"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "university",
+        "finance",
+        "policy",
+        "legal",
+        "medical",
+        "ecommerce",
+        "research",
+        "company_docs",
+        "multi_hop",
+        "other"
+      ]
+    },
+    "query": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieved_contexts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "text"
+        ],
+        "properties": {
+          "chunk_id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "timestamp": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "generated_answer": {
+      "type": "string"
+    },
+    "gold_answer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "autopsy": {
+      "type": "object",
+      "required": [
+        "pipeline_stage",
+        "failure_type",
+        "root_cause",
+        "evidence_chunk_ids",
+        "severity",
+        "repair_action"
+      ],
+      "properties": {
+        "pipeline_stage": {
+          "type": "string",
+          "enum": [
+            "query_understanding",
+            "retrieval",
+            "reranking",
+            "synthesis",
+            "citation",
+            "freshness",
+            "conflict_resolution",
+            "no_failure"
+          ]
+        },
+        "failure_type": {
+          "type": "string",
+          "enum": [
+            "ambiguous_query_not_resolved",
+            "entity_mismatch",
+            "constraint_ignored",
+            "scope_misread",
+            "missing_evidence",
+            "wrong_chunk",
+            "low_recall",
+            "distractor_context",
+            "important_chunk_ranked_low",
+            "distractor_ranked_high",
+            "duplicate_context_overweighted",
+            "hallucination",
+            "contradiction",
+            "overgeneralization",
+            "partial_answer",
+            "unsupported_claim",
+            "wrong_comparison",
+            "numeric_error",
+            "wrong_citation",
+            "citation_missing",
+            "citation_overclaim",
+            "stale_context",
+            "freshness_check_missing",
+            "conflicting_sources_unresolved",
+            "minority_source_overweighted",
+            "no_failure"
+          ]
+        },
+        "root_cause": {
+          "type": "string"
+        },
+        "evidence_chunk_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "repair_action": {
+          "type": "string"
+        },
+        "new_retrieval_plan": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "step",
+              "retriever",
+              "query"
+            ],
+            "properties": {
+              "step": {
+                "type": "integer"
+              },
+              "retriever": {
+                "type": "string"
+              },
+              "query": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+﻿{
+  "model": "Qwen/Qwen3-8B base",
+  "dataset": "rag_autopsy_v1_1000_realistic_test",
+  "valid_json_rate": 1.0,
+  "schema_valid_rate": 0.68,
+  "stage_accuracy": 0.0,
+  "failure_type_macro_f1": 0.0,
+  "severity_accuracy": 0.17,
+  "evidence_chunk_f1": 0.0,
+  "n": 100
+}

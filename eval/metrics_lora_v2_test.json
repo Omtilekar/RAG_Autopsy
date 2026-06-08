@@ -1,0 +1,13 @@
+﻿{
+  "model": "rag-autopsy-qwen3-8b-lora-v2",
+  "base_model": "Qwen/Qwen3-8B",
+  "dataset": "rag_autopsy_v2_hard_test",
+  "valid_json_rate": 1.0,
+  "schema_valid_rate": 1.0,
+  "stage_accuracy": 1.0,
+  "failure_type_macro_f1": 0.9965512070775228,
+  "severity_accuracy": 1.0,
+  "evidence_chunk_f1": 0.9983333333333333,
+  "n": 300,
+  "note": "V2 synthetic hard benchmark with template-disjoint train/test entities."
+}

@@ -1,0 +1,34 @@
+.venv/
+.venv_train/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+*.egg-info/
+build/
+dist/
+
+# Local model artifacts and training checkpoints belong in model storage/Hugging Face.
+outputs/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Local editor and OS files.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime scratch/log output.
+*.log
+tmp/
+temp/
